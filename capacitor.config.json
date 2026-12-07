@@ -1,0 +1,6 @@
+{
+  "appId": "com.periodictablemastery.app",
+  "appName": "Periodic Table Mastery",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
